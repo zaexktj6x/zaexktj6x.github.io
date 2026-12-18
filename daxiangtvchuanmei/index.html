@@ -1,0 +1,793 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大象tv传媒_大象tv传媒官网内容平台_大象tv传媒节目资讯与合作</title>
+<meta name="description" content="大象tv传媒官方内容平台，汇聚大象tv传媒节目资讯、专题策划、制作团队介绍与合作方式，浏览品牌动态与精选内容。">
+<meta name="keywords" content="大象tv传媒">
+<meta name="theme-color" content="#173b52">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "大象tv传媒",
+  "url": "https://www.daxiangtv.com/",
+  "description": "大象tv传媒官方内容平台，提供节目资讯、专题策划、制作团队与合作信息。",
+  "foundingDate": "2012",
+  "areaServed": "中国",
+  "sameAs": [
+    "https://www.daxiangtv.com/"
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#173b52;
+    --ink-2:#0f2a3b;
+    --teal:#0f7c86;
+    --teal-soft:#e6f3f4;
+    --amber:#e38b2c;
+    --amber-soft:#fff3e4;
+    --neutral-0:#ffffff;
+    --neutral-1:#f5f8fa;
+    --neutral-2:#e8eef2;
+    --text:#22313b;
+    --muted:#5c6f7b;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(23,59,82,.10);
+    --shadow-2:0 4px 14px rgba(23,59,82,.08);
+    --max:1180px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--text);
+    background:var(--neutral-1);
+    line-height:1.75;
+    font-size:clamp(15px,.55vw + 13.6px,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3,h4{line-height:1.3;margin:0 0 .5em;color:var(--ink-2)}
+  p{margin:0 0 1em}
+  ul{margin:0;padding:0;list-style:none}
+  .wrap{width:min(var(--max),92vw);margin-inline:auto}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--amber);color:#fff;padding:.6rem 1rem;z-index:99;border-radius:0 0 8px 0}
+  .skip:focus{left:0}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--neutral-2);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0;flex-wrap:wrap}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;letter-spacing:.5px;font-size:1.15rem;color:var(--ink-2)}
+  .logo .mark{
+    width:2.2rem;height:2.2rem;border-radius:12px;flex:0 0 auto;
+    background:linear-gradient(140deg,var(--teal),var(--ink));
+    color:#fff;display:grid;place-items:center;font-size:1.05rem;
+    box-shadow:var(--shadow-2);
+  }
+  .logo span.k{color:var(--teal)}
+  nav.primary ul{display:flex;gap:.2rem;align-items:center}
+  nav.primary a{
+    display:block;padding:.45rem .8rem;border-radius:999px;color:var(--muted);
+    font-size:.95rem;font-weight:600;transition:background .2s,color .2s;
+  }
+  nav.primary a:hover,nav.primary a:focus-visible{background:var(--teal-soft);color:var(--ink);outline:none}
+  nav.primary a:focus-visible{box-shadow:0 0 0 3px rgba(15,124,134,.35)}
+  .burger{
+    display:none;background:var(--teal-soft);border:1px solid var(--neutral-2);
+    border-radius:10px;width:2.8rem;height:2.5rem;place-items:center;cursor:pointer;
+  }
+  .burger:focus-visible{outline:3px solid rgba(15,124,134,.4);outline-offset:2px}
+  .burger span{display:block;width:1.25rem;height:2px;background:var(--ink);position:relative}
+  .burger span::before,.burger span::after{content:"";position:absolute;left:0;width:100%;height:2px;background:var(--ink)}
+  .burger span::before{top:-6px}.burger span::after{top:6px}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;color:#eaf4f7;
+    background:
+      radial-gradient(1100px 520px at 88% -10%,rgba(15,124,134,.55),transparent 60%),
+      radial-gradient(760px 420px at 5% 110%,rgba(227,139,44,.35),transparent 62%),
+      linear-gradient(150deg,#0f2a3b,#173b52 55%,#123447);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+    background-size:44px 44px;pointer-events:none;
+  }
+  .hero .wrap{position:relative;z-index:2;padding:clamp(2.6rem,6vw,4.6rem) 0}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;
+    letter-spacing:.14em;color:#9fe0e6;background:rgba(15,124,134,.22);
+    border:1px solid rgba(159,224,230,.35);padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+  }
+  h1{font-size:clamp(1.9rem,4.4vw,3.1rem);color:#fff;letter-spacing:-.5px;margin-bottom:.6rem}
+  h1 em{font-style:normal;color:#ffc178}
+  .hero p.lead{color:#c8dde4;font-size:clamp(1rem,1.4vw,1.12rem);max-width:38em}
+  .hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.72rem 1.5rem;
+    font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+    transition:transform .18s ease,background .2s,box-shadow .2s;
+  }
+  .btn-primary{background:var(--amber);color:#2a1602;box-shadow:0 8px 22px rgba(227,139,44,.35)}
+  .btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);background:#f0993c;outline:none}
+  .btn-ghost{border-color:rgba(255,255,255,.35);color:#eaf4f7;background:rgba(255,255,255,.06)}
+  .btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.16);transform:translateY(-2px);outline:none}
+  .btn:focus-visible{box-shadow:0 0 0 3px rgba(255,255,255,.55)}
+  .hero-card{
+    background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+    border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+  }
+  .hero-card h2{color:#fff;font-size:1.05rem;margin-bottom:.9rem}
+  .stat-list{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+  .stat{background:rgba(9,28,40,.42);border-radius:12px;padding:.75rem .85rem}
+  .stat b{display:block;font-size:1.35rem;color:#ffc178;line-height:1.2}
+  .stat span{font-size:.8rem;color:#bcd4dc}
+
+  /* Sections */
+  section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+  .sec-head{max-width:46em;margin-bottom:2rem}
+  .sec-tag{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;color:var(--teal);text-transform:uppercase;margin-bottom:.55rem}
+  h2{font-size:clamp(1.45rem,2.6vw,2rem)}
+  .sec-head p{color:var(--muted)}
+
+  .alt{background:var(--neutral-0)}
+
+  /* about */
+  .about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,3vw,3rem);align-items:start}
+  .about-grid p{color:#3b4d58}
+  .quote{
+    border-left:4px solid var(--amber);background:var(--amber-soft);
+    padding:1rem 1.2rem;border-radius:0 12px 12px 0;color:#5a3d1a;font-weight:600;
+  }
+  .feature-list{display:grid;gap:.85rem;margin-top:1.2rem}
+  .feature-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem;color:#3b4d58}
+  .dot{width:.55rem;height:.55rem;border-radius:50%;background:var(--teal);margin-top:.62rem;flex:0 0 auto}
+
+  /* programs */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+  .chip{
+    border:1px solid var(--neutral-2);background:var(--neutral-0);color:var(--muted);
+    border-radius:999px;padding:.4rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;
+    transition:all .18s ease;
+  }
+  .chip:hover{border-color:var(--teal);color:var(--teal)}
+  .chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .chip:focus-visible{outline:3px solid rgba(15,124,134,.35);outline-offset:2px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem}
+  .card{
+    background:var(--neutral-0);border:1px solid var(--neutral-2);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(15,124,134,.4)}
+  .card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--teal-soft)}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .card:hover .thumb img{transform:scale(1.06)}
+  .card .body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .badge{align-self:flex-start;font-size:.72rem;font-weight:800;letter-spacing:.08em;color:var(--teal);background:var(--teal-soft);padding:.18rem .6rem;border-radius:999px}
+  .card h3{font-size:1.05rem;margin:0}
+  .card p{font-size:.9rem;color:var(--muted);margin:0}
+  .meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--neutral-2)}
+  .meta small{color:#8198a3;font-size:.78rem}
+  .like-btn{
+    display:inline-flex;align-items:center;gap:.35rem;background:transparent;border:1px solid var(--neutral-2);
+    border-radius:999px;padding:.25rem .7rem;font-size:.8rem;font-weight:700;color:var(--muted);cursor:pointer;transition:all .18s;
+  }
+  .like-btn:hover{border-color:var(--amber);color:#b06a15}
+  .like-btn[aria-pressed="true"]{background:var(--amber-soft);border-color:var(--amber);color:#b06a15}
+  .like-btn:focus-visible{outline:3px solid rgba(227,139,44,.35);outline-offset:2px}
+
+  /* news list */
+  .news-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.1rem}
+  .news-item{
+    background:var(--neutral-0);border:1px solid var(--neutral-2);border-radius:14px;padding:1.05rem 1.15rem;
+    border-left:5px solid var(--teal);transition:transform .2s ease,box-shadow .2s ease;
+  }
+  .alt .news-item{background:var(--neutral-1)}
+  .news-item:hover{transform:translateY(-3px);box-shadow:var(--shadow-2)}
+  .news-item time{font-size:.78rem;color:#8198a3;font-weight:700;letter-spacing:.04em}
+  .news-item h3{font-size:1rem;margin:.35rem 0 .4rem}
+  .news-item p{font-size:.9rem;color:var(--muted);margin:0}
+  .news-item article{background:none;border:0;padding:0}
+
+  /* team */
+  .team-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1.1rem}
+  .person{
+    background:var(--neutral-0);border:1px solid var(--neutral-2);border-radius:var(--radius);
+    padding:1.2rem;text-align:left;transition:transform .2s,box-shadow .2s;
+  }
+  .alt .person{background:var(--neutral-1)}
+  .person:hover{transform:translateY(-4px);box-shadow:var(--shadow-2)}
+  .avatar{width:3.2rem;height:3.2rem;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;background:linear-gradient(140deg,var(--teal),var(--ink));margin-bottom:.7rem}
+  .person h3{font-size:1rem;margin-bottom:.15rem}
+  .person .role{font-size:.82rem;color:var(--teal);font-weight:700;margin-bottom:.5rem;display:block}
+  .person p{font-size:.88rem;color:var(--muted);margin:0}
+
+  /* faq */
+  .faq{display:grid;gap:.7rem;max-width:56em}
+  details{
+    background:var(--neutral-0);border:1px solid var(--neutral-2);border-radius:12px;padding:.1rem .2rem;
+    transition:border-color .2s;
+  }
+  .alt details{background:var(--neutral-1)}
+  details[open]{border-color:rgba(15,124,134,.45)}
+  summary{
+    cursor:pointer;font-weight:700;padding:.85rem 1rem;color:var(--ink-2);list-style:none;
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--teal);font-weight:800;font-size:1.15rem;transition:transform .2s}
+  details[open] summary::after{content:"–"}
+  summary:hover{color:var(--teal)}
+  summary:focus-visible{outline:3px solid rgba(15,124,134,.35);outline-offset:2px;border-radius:10px}
+  details p{padding:0 1rem 1rem;margin:0;font-size:.92rem;color:var(--muted)}
+
+  /* contact / form */
+  .contact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.6rem)}
+  .info-rows{display:grid;gap:.9rem;margin-top:1.2rem}
+  .info-row{display:flex;gap:.8rem;align-items:flex-start;background:var(--neutral-0);border:1px solid var(--neutral-2);border-radius:12px;padding:.9rem 1rem}
+  .alt .info-row{background:var(--neutral-1)}
+  .info-row b{display:block;font-size:.95rem}
+  .info-row span{font-size:.88rem;color:var(--muted)}
+  .ico{width:2.2rem;height:2.2rem;border-radius:10px;background:var(--teal-soft);color:var(--teal);display:grid;place-items:center;font-weight:800;flex:0 0 auto}
+  form{background:var(--neutral-0);border:1px solid var(--neutral-2);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow-2)}
+  .alt form{background:var(--neutral-1)}
+  .field{margin-bottom:.9rem}
+  label{display:block;font-size:.85rem;font-weight:700;color:var(--ink);margin-bottom:.3rem}
+  input,select,textarea{
+    width:100%;font:inherit;font-size:.94rem;color:var(--text);background:var(--neutral-0);
+    border:1px solid var(--neutral-2);border-radius:10px;padding:.62rem .8rem;transition:border-color .2s,box-shadow .2s;
+  }
+  textarea{min-height:110px;resize:vertical}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(15,124,134,.18)}
+  .form-note{font-size:.8rem;color:#8198a3;margin:.6rem 0 0}
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+    background:var(--ink-2);color:#fff;padding:.75rem 1.3rem;border-radius:999px;font-size:.9rem;font-weight:600;
+    box-shadow:0 12px 30px rgba(15,42,59,.35);opacity:0;pointer-events:none;transition:all .3s ease;z-index:80;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* footer */
+  footer.site{background:var(--ink-2);color:#b9ced6;padding:2.6rem 0 1.4rem;margin-top:0}
+  footer.site h2{color:#fff;font-size:1.05rem;margin-bottom:.7rem}
+  footer.site a{color:#b9ced6;transition:color .2s}
+  footer.site a:hover{color:#ffc178}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+  .foot-grid p{font-size:.9rem;color:#93aeb8;margin:0 0 .7rem}
+  .foot-grid li{font-size:.9rem;margin-bottom:.45rem}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8298a2}
+  .top-btn{
+    position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+    background:var(--ink);color:#fff;border:0;display:grid;place-items:center;cursor:pointer;font-size:1.1rem;
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:var(--shadow);z-index:70;
+  }
+  .top-btn.show{opacity:1;pointer-events:auto}
+  .top-btn:hover{transform:translateY(-3px);background:var(--teal)}
+  .top-btn:focus-visible{outline:3px solid rgba(227,139,44,.6);outline-offset:2px}
+
+  /* media queries */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr}
+    .about-grid,.contact-wrap{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .burger{display:grid}
+    nav.primary{
+      width:100%;max-height:0;overflow:hidden;transition:max-height .32s ease;
+    }
+    nav.primary.open{max-height:26rem}
+    nav.primary ul{flex-direction:column;align-items:stretch;padding:.4rem 0 .7rem;gap:.15rem}
+    nav.primary a{padding:.65rem .9rem;border-radius:10px}
+    .hero-card{margin-top:.4rem}
+    .stat-list{grid-template-columns:1fr 1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .foot-bottom{justify-content:flex-start}
+    .top-btn{right:.8rem;bottom:.8rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="大象tv传媒首页">
+      <span class="mark" aria-hidden="true">象</span>
+      <span>大象<span class="k">tv</span>传媒</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="primary-nav">
+      <span aria-hidden="true"></span>
+    </button>
+    <nav class="primary" id="primary-nav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#programs">精选节目</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#team">制作团队</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">内容制作 · 融媒传播 · 品牌合作</span>
+          <h1>大象tv传媒，让好内容被更多人看见</h1>
+          <p class="lead">大象tv传媒是一家专注视频内容策划、节目制作与融媒传播的机构。我们围绕纪实短片、品牌影像、城市文化与青年生活方式持续推出选题，用稳定的制作体系与真实的现场感，讲好每一个值得被记录的故事。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#programs">浏览精选节目</a>
+            <a class="btn btn-ghost" href="#contact">洽谈内容合作</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="大象tv传媒数据概览">
+          <h2>平台数据速览</h2>
+          <div class="stat-list">
+            <div class="stat"><b>12 年</b><span>内容制作经验</span></div>
+            <div class="stat"><b>380+</b><span>原创短片与节目</span></div>
+            <div class="stat"><b>46 座</b><span>合作拍摄城市</span></div>
+            <div class="stat"><b>2.4 亿</b><span>全网内容曝光</span></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">About</span>
+        <h2>关于大象tv传媒</h2>
+        <p>从一支小型摄制组走到今天，大象tv传媒始终相信：内容的价值来自扎实的调研、可信的表达与对观看体验的尊重。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>大象tv传媒成立于2014年，最初以城市文化纪录短片起步，逐步发展为覆盖选题策划、现场拍摄、后期制作、分发运营的完整内容团队。我们的工作方式强调"先调研、再开机"，每一个选题都要经过实地走访与多方求证，确保画面里的人和事经得起打量。</p>
+          <p>在内容方向上，大象tv传媒重点布局纪实影像、品牌内容、文化访谈与生活观察四条线。团队擅长在有限拍摄周期内抓住真实状态，同时用清晰的结构与克制的剪辑，让复杂的信息变得容易理解。这种平衡能力，正是许多合作方长期选择大象tv传媒的原因。</p>
+          <p>除了自有内容，我们同样承接定制化影像项目，为文化机构、城市文旅单位与消费品牌提供从策略到成片的一体化服务。项目启动后，大象tv传媒会给出明确的分镜与拍摄排期，并在后期阶段保留充分的沟通窗口，让每一次修改都指向更准确的表达。</p>
+          <ul class="feature-list">
+            <li><span class="dot" aria-hidden="true"></span><span><strong>真实优先：</strong>拒绝摆拍式表达，用现场细节建立可信度。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>结构清晰：</strong>每一条内容都有明确的叙事主线与信息重点。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>节奏可控：</strong>标准化制作流程，保障交付时间与画面质量。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>传播友好：</strong>成片适配多种屏幕比例与分发渠道，减少二次制作成本。</span></li>
+          </ul>
+        </div>
+        <div>
+          <blockquote class="quote">"我们不追逐一时的话题热度，而是希望大象tv传媒出品的每一帧，在几年后回看依然成立。"</blockquote>
+          <p style="margin-top:1.2rem">基于上述标准，大象tv传媒在内部建立了选题评审与成片复盘机制：立项前评估真实性、可拍摄性与受众价值；上线后追踪完播率、互动结构与观众反馈，把结论沉淀进下一轮的策划。这个闭环让团队的内容判断越来越稳，也让合作项目的沟通成本持续下降。</p>
+          <p>目前，大象tv传媒的常驻团队包含导演、摄影、剪辑、文字与运营岗位，并在多个城市拥有稳定的协作拍摄资源，可根据项目规模灵活配置人员。我们也欢迎年轻的创作者通过投稿通道加入选题共创，让更多独特视角进入大象tv传媒的内容序列。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="programs">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Programs</span>
+        <h2>精选节目与专题</h2>
+        <p>以下为大象tv传媒近一年推出的代表性内容，涵盖纪实、文化、生活与品牌四条主线。点击标签可筛选对应类型的节目。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按类型筛选节目">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="doc" aria-pressed="false">纪实影像</button>
+        <button class="chip" data-filter="culture" aria-pressed="false">文化访谈</button>
+        <button class="chip" data-filter="life" aria-pressed="false">生活观察</button>
+        <button class="chip" data-filter="brand" aria-pressed="false">品牌内容</button>
+      </div>
+
+      <div class="cards" id="cardList">
+        <article class="card" data-cat="doc">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="大象tv传媒纪实影像《山海之间》的拍摄现场：清晨的山路与摄制设备" loading="lazy" width="800" height="500">
+          </div>
+          <div class="body">
+            <span class="badge">纪实影像</span>
+            <h3>山海之间：一条老路的三十个清晨</h3>
+            <p>大象tv传媒摄制组驻点十四天，跟随养护工人与早班司机的脚步，记录一条山区公路如何连接起散落的村落与市场。</p>
+            <div class="meta">
+              <small>12 集 · 已上线</small>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span><span class="num">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="culture">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="大象tv传媒文化访谈栏目《对话者》录制现场，嘉宾与主持人在灯光下交谈" loading="lazy" width="800" height="500">
+          </div>
+          <div class="body">
+            <span class="badge">文化访谈</span>
+            <h3>对话者：与六位手艺人聊"慢"的意义</h3>
+            <p>从木作到漆器，大象tv传媒把镜头对准工作台，让技艺本身成为主角，讨论传统工艺在当代生活中的位置与可能。</p>
+            <div class="meta">
+              <small>6 期 · 持续更新</small>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span><span class="num">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="大象tv传媒生活观察系列拍摄的城市夜景与步行街道" loading="lazy" width="800" height="500">
+          </div>
+          <div class="body">
+            <span class="badge">生活观察</span>
+            <h3>入夜以后：城市夜班族的十二小时</h3>
+            <p>便利店店员、地铁检修员、快递分拣中心值班长——大象tv传媒用平行剪辑呈现同一座城市里互不相识的夜间工作者。</p>
+            <div class="meta">
+              <small>8 集 · 已完结</small>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span><span class="num">174</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brand">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=800&q=70" alt="大象tv传媒为消费品牌拍摄产品影像的棚内布光场景" loading="lazy" width="800" height="500">
+          </div>
+          <div class="body">
+            <span class="badge">品牌内容</span>
+            <h3>从原料到货架：一支产品背后的完整旅程</h3>
+            <p>大象tv传媒以工业化叙事手法，把一个消费品牌的生产链路拆解为可感知的环节，让"品质"由画面自己说出口。</p>
+            <div class="meta">
+              <small>定制项目 · 已交付</small>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span><span class="num">63</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?auto=format&fit=crop&w=800&q=70" alt="大象tv传媒纪录片《回声》中湖面与远山的自然景色" loading="lazy" width="800" height="500">
+          </div>
+          <div class="body">
+            <span class="badge">纪实影像</span>
+            <h3>回声：湿地监测员的年度笔记</h3>
+            <p>一年四个季节的定点拍摄，大象tv传媒陪同湿地监测员完成他的巡护日志，把生态变化写成可以被看见的时间刻度。</p>
+            <div class="meta">
+              <small>4 集 · 4K 版本</small>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span><span class="num">211</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="culture">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="大象tv传媒文化专题中书店书架与阅读者的画面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="body">
+            <span class="badge">文化访谈</span>
+            <h3>一页之间：独立书店的十年</h3>
+            <p>大象tv传媒走访五座城市的独立书店经营者，聊选书逻辑、社群运营与实体空间如何在数字时代重新找到自己的读者。</p>
+            <div class="meta">
+              <small>5 期 · 已上线</small>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span><span class="num">87</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">News</span>
+        <h2>大象tv传媒动态资讯</h2>
+        <p>节目上线、拍摄手记、合作进展与团队活动，这里同步记录大象tv传媒的日常节奏。</p>
+      </div>
+      <div class="news-grid">
+        <div class="news-item">
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>《山海之间》第二季完成首轮补拍</h3>
+          <article><p>大象tv传媒摄制组在初雪前完成山区公路补拍，新增了三处村落生活场景，第二季预计于明年春季与观众见面。</p></article>
+        </div>
+        <div class="news-item">
+          <time datetime="2026-11-14">2026 年 11 月 14 日</time>
+          <h3>跨城市协作拍摄流程进一步标准化</h3>
+          <article><p>大象tv传媒更新了异地摄制的设备清单与人员排期模板，将平均进场准备时间压缩约两成，进一步提升现场效率。</p></article>
+        </div>
+        <div class="news-item">
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <h3>「青年影像共创计划」开放新一轮投稿</h3>
+          <article><p>面向独立创作者征集的共创计划继续推进，大象tv传媒将提供后期指导与分发资源，优秀选题进入正式制作序列。</p></article>
+        </div>
+        <div class="news-item">
+          <time datetime="2026-10-08">2026 年 10 月 8 日</time>
+          <h3>品牌内容线年度复盘完成</h3>
+          <article><p>大象tv传媒整理了全年品牌项目数据，发现"流程可视化"类叙事完播率明显更高，这一结论已写入新一轮内容指南。</p></article>
+        </div>
+        <div class="news-item" style="border-left-color:var(--amber)">
+          <time datetime="2026-09-19">2026 年 9 月 19 日</time>
+          <h3>《对话者》录影棚升级为双机位方案</h3>
+          <article><p>为保留更多现场反应，大象tv传媒对访谈棚的机位与灯光重新设计，观众将看到更自然、更贴近真实的对话质感。</p></article>
+        </div>
+        <div class="news-item" style="border-left-color:var(--amber)">
+          <time datetime="2026-08-27">2026 年 8 月 27 日</time>
+          <h3>与多家城市文旅单位达成内容合作</h3>
+          <article><p>大象tv传媒围绕城市文化推出多条短片方案，以普通人视角串联街区、工厂与老市场，形成可长期更新的内容序列。</p></article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="team">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Team</span>
+        <h2>内容制作团队</h2>
+        <p>一支习惯在开机前把所有问题问完的团队。以下为参与大象tv传媒核心项目的部分成员。</p>
+      </div>
+      <div class="team-grid">
+        <div class="person">
+          <div class="avatar" aria-hidden="true">陈</div>
+          <h3>陈叙</h3>
+          <span class="role">内容总监</span>
+          <p>负责大象tv传媒的选题方向与叙事把关，坚持从现场出发决定每个镜头的取舍。</p>
+        </div>
+        <div class="person">
+          <div class="avatar" aria-hidden="true">林</div>
+          <h3>林砚</h3>
+          <span class="role">总导演</span>
+          <p>擅长纪实与访谈结合的拍摄方式，主导《山海之间》《对话者》等项目的现场执行。</p>
+        </div>
+        <div class="person">
+          <div class="avatar" aria-hidden="true">周</div>
+          <h3>周衍</h3>
+          <span class="role">摄影指导</span>
+          <p>关注自然光与现场氛围，为大象tv传媒建立了一套可复用的外景布光与镜头语言规范。</p>
+        </div>
+        <div class="person">
+          <div class="avatar" aria-hidden="true">苏</div>
+          <h3>苏见</h3>
+          <span class="role">后期主编</span>
+          <p>负责剪辑节奏与结构梳理，能在大量素材中迅速找到可支撑主题的关键瞬间。</p>
+        </div>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--muted);max-width:52em">除常驻成员外，大象tv传媒还与一批摄影师、声音设计师、文案与运营伙伴保持长期协作。项目启动时，我们会根据内容类型与拍摄地域组建最合适的小组，确保每个环节都有清晰的负责人。团队内部推行周度素材复盘，谁提出问题谁负责验证，避免判断停留在主观感觉上。</p>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于大象tv传媒的内容、合作流程与投稿方式，以下是观众与合作方最常提出的问题。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>大象tv传媒主要做哪几类内容？</summary>
+          <p>大象tv传媒的内容集中在纪实影像、文化访谈、生活观察与品牌内容四条主线。每条线都有相对固定的制作标准与视觉规范，同时保留一定的弹性，用于适配不同拍摄条件与传播场景。</p>
+        </details>
+        <details>
+          <summary>合作项目从确认到交付大概需要多长时间？</summary>
+          <p>常规短片项目一般为四到六周，包含调研、分镜、拍摄与后期。若涉及多地拍摄或复杂动画，周期会相应延长。大象tv传媒在项目启动时会给出明确排期表，并在关键节点安排确认环节。</p>
+        </details>
+        <details>
+          <summary>可以用现有素材重新剪成更短的版本吗？</summary>
+          <p>可以。大象tv传媒支持竖版、横版与不同时长版本的同源改编，前提是原始素材与授权范围允许。团队会在报价中单独说明二次剪辑的工作量与交付周期。</p>
+        </details>
+        <details>
+          <summary>个人创作者如何向大象tv传媒投稿？</summary>
+          <p>可通过下方合作联系表单提交选题，注明拍摄地域、可执行周期与初步构思。大象tv传媒会在一周内回复，选题通过后将进入共创沟通环节，并提供必要的设备与后期支持。</p>
+        </details>
+        <details>
+          <summary>成片的版权与使用范围如何约定？</summary>
+          <p>大象tv传媒会依据项目类型在合同中明确版权归属、播放渠道与使用期限。自有节目保留完整版权，定制项目则按照约定分配使用权，避免后续传播出现歧义。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Contact</span>
+        <h2>与大象tv传媒取得联系</h2>
+        <p>无论你是想推荐选题、洽谈品牌合作，还是希望加入共创计划，都可以通过下面的方式联系大象tv传媒。</p>
+      </div>
+      <div class="contact-wrap">
+        <div>
+          <p>大象tv传媒的内容团队常驻多地，项目沟通以线上会议与现场勘景相结合的方式推进。提交需求时，请尽量说明内容目的、目标平台与期望时长，我们会在收到信息后安排对应的项目负责人跟进。</p>
+          <div class="info-rows">
+            <div class="info-row">
+              <span class="ico" aria-hidden="true">合</span>
+              <div><b>商务合作</b><span>品牌影像、定制节目与内容授权，工作日 9:30–18:30 回复</span></div>
+            </div>
+            <div class="info-row">
+              <span class="ico" aria-hidden="true">投</span>
+              <div><b>选题投稿</b><span>个人与团队选题均可提交，大象tv传媒提供后续制作支持</span></div>
+            </div>
+            <div class="info-row">
+              <span class="ico" aria-hidden="true">媒</span>
+              <div><b>媒体与转载</b><span>请注明来源"大象tv传媒"，并保留原始出处信息</span></div>
+            </div>
+          </div>
+        </div>
+        <form id="contactForm" novalidate>
+          <div class="field">
+            <label for="cf-name">称呼</label>
+            <input id="cf-name" name="name" type="text" placeholder="请输入您的姓名或机构名称" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="cf-type">意向类型</label>
+            <select id="cf-type" name="type">
+              <option value="brand">品牌内容合作</option>
+              <option value="topic">选题投稿</option>
+              <option value="license">内容授权与转载</option>
+              <option value="other">其他咨询</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cf-msg">需求说明</label>
+            <textarea id="cf-msg" name="message" placeholder="请简单描述内容目的、目标平台、期望时长与时间安排" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">提交给大象tv传媒</button>
+          <p class="form-note">本表单仅作前端演示，提交后不会上传任何信息。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h2>大象tv传媒</h2>
+        <p>专注纪实影像、文化访谈、生活观察与品牌内容的制作机构，用真实与结构并重的表达，让好内容被更多人看见。</p>
+      </div>
+      <div>
+        <h2>页面导航</h2>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#programs">精选节目</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#team">制作团队</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>内容方向</h2>
+        <ul>
+          <li><a href="#programs">纪实影像</a></li>
+          <li><a href="#programs">文化访谈</a></li>
+          <li><a href="#programs">生活观察</a></li>
+          <li><a href="#programs">品牌内容</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>支持与帮助</h2>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">合作联系</a></li>
+          <li><a href="#contact">选题投稿</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 大象tv传媒 版权所有</span>
+      <span>内容合作与授权请通过页面表单联系</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('primary-nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      showToast('已筛选出 ' + shown + ' 个节目');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var active = btn.getAttribute('aria-pressed') === 'true';
+      if(active){
+        numEl.textContent = String(n - 1);
+        btn.setAttribute('aria-pressed','false');
+        showToast('已取消喜欢');
+      }else{
+        numEl.textContent = String(n + 1);
+        btn.setAttribute('aria-pressed','true');
+        showToast('感谢喜欢，已记录');
+      }
+    });
+  });
+
+  /* 表单提交反馈 */
+  var form = document.getElementById('contactForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cf-name').value.trim();
+    var msg = document.getElementById('cf-msg').value.trim();
+    if(!name || !msg){
+      showToast('请填写称呼与需求说明');
+      return;
+    }
+    showToast('已收到您的信息，大象tv传媒将尽快联系');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
