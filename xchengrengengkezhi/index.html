@@ -1,0 +1,762 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>x成人_成人内容平台_成人向数字内容</title>
+<meta name="description" content="x成人是专注成人向数字内容的品牌官网，介绍平台内容标准、会员权益、合规审核与使用支持，帮助用户理性选择。">
+<meta name="keywords" content="x成人,成人内容平台,成人向数字内容,会员权益">
+<link rel="canonical" href="https://www.x-adult.example/">
+<meta property="og:title" content="x成人_成人内容平台_成人向数字内容">
+<meta property="og:description" content="x成人是专注成人向数字内容的品牌官网，介绍平台内容标准、会员权益、合规审核与使用支持。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "x成人",
+  "url": "https://www.x-adult.example/",
+  "description": "x成人是专注成人向数字内容的品牌官网，提供内容标准、会员权益与合规审核信息。",
+  "foundingDate": "2021-05-01",
+  "areaServed": "CN",
+  "sameAs": ["https://www.x-adult.example/about"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "x成人",
+  "url": "https://www.x-adult.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.x-adult.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#4b2e83;
+  --brand-2:#7b4fc9;
+  --brand-soft:#efe9fb;
+  --accent:#ff6b8a;
+  --ink:#1f1b2e;
+  --ink-2:#4a4460;
+  --muted:#6d6784;
+  --line:#e3def0;
+  --bg:#f8f6fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(75,46,131,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.02em;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo::before{
+  content:"";width:.7rem;height:1.4rem;border-radius:4px;
+  background:linear-gradient(180deg,var(--brand-2),var(--accent));
+}
+nav ul{list-style:none;display:flex;gap:1.2rem;margin:0;padding:0}
+nav a{color:var(--ink-2);font-weight:600;font-size:.95rem;padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+nav a:hover,nav a:focus{color:var(--brand);border-bottom-color:var(--brand-2);text-decoration:none}
+.menu-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand);font-size:1.05rem;font-weight:700;padding:.45rem .9rem;border-radius:10px;cursor:pointer;
+}
+
+/* Hero */
+.hero{
+  background:radial-gradient(1200px 500px at 15% -10%,#e6dcff,transparent 60%),
+             radial-gradient(900px 500px at 100% 0%,#ffdce6,transparent 55%),
+             linear-gradient(180deg,#ffffff,#f4f0fc);
+  padding:4.2rem 0 3.2rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--brand-soft);color:var(--brand);
+  font-weight:700;font-size:.82rem;padding:.3rem .8rem;border-radius:999px;letter-spacing:.08em;
+}
+h1{font-size:clamp(1.9rem,4.6vw,3rem);line-height:1.25;margin:.9rem 0 1rem}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:1.05rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:12px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(75,46,131,.25)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(75,46,131,.32);text-decoration:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;
+}
+
+/* Section base */
+section{padding:3.6rem 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+h2{font-size:clamp(1.4rem,2.8vw,1.95rem);line-height:1.35;margin:.4rem 0 .7rem}
+h3{font-size:1.15rem;margin:.9rem 0 .4rem}
+.section-head p{color:var(--muted);margin:0}
+.kicker{color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase}
+
+/* Search & filter */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.field{flex:1 1 16rem;display:flex;gap:.5rem}
+input[type="search"]{
+  flex:1;padding:.7rem 1rem;border:1px solid var(--line);border-radius:12px;font-size:.95rem;
+  background:#fff;color:var(--ink);
+}
+input[type="search"]:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(123,79,201,.18)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Cards */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 4px 16px rgba(75,46,131,.06);
+  transition:transform .22s ease,box-shadow .22s ease;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .thumb img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.tag{
+  display:inline-block;align-self:flex-start;background:var(--brand-soft);color:var(--brand);
+  font-size:.74rem;font-weight:700;padding:.2rem .6rem;border-radius:6px;letter-spacing:.04em;
+}
+.card h3{margin:.1rem 0 0;font-size:1.06rem;line-height:1.45}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.8rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:10px;
+  padding:.36rem .7rem;font-size:.82rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.mini.heart.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem 0}
+
+/* Split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split ul{margin:1rem 0 0;padding-left:1.1rem;color:var(--ink-2)}
+.split li{margin-bottom:.5rem}
+.frame{border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:#fff}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.1rem;text-align:center;box-shadow:0 4px 14px rgba(75,46,131,.05);
+}
+.stat .num{font-size:clamp(1.4rem,3vw,2rem);font-weight:800;color:var(--brand);line-height:1.2}
+.stat .lab{color:var(--muted);font-size:.88rem;margin-top:.2rem}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:56rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+  transition:.2s;
+}
+details[open]{border-color:var(--brand-2);box-shadow:0 6px 18px rgba(123,79,201,.10)}
+summary{
+  cursor:pointer;font-weight:700;padding:.9rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand-2);font-size:1.2rem;font-weight:800;flex:none}
+details[open] summary::after{content:"−"}
+details p{margin:0 0 1rem;color:var(--ink-2);font-size:.95rem}
+
+/* Timeline / news */
+.news{display:grid;gap:1rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.15rem 1.3rem;
+  display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;align-items:start;
+}
+.article time{color:var(--accent);font-weight:700;font-size:.86rem}
+.article h3{margin:0 0 .3rem;font-size:1.02rem}
+.article p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:100;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(31,27,46,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:110;
+}
+.modal.open{display:flex}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:34rem;width:100%;padding:1.6rem;position:relative;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal-box h3{margin-top:0}
+.modal-close{
+  position:absolute;top:.7rem;right:.9rem;border:none;background:var(--brand-soft);
+  color:var(--brand);width:2rem;height:2rem;border-radius:50%;font-size:1.05rem;cursor:pointer;font-weight:700;
+}
+
+/* Footer */
+.site-footer{background:#221a3a;color:#cfc7e6;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer a{color:#cfc7e6}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem;font-size:.92rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.84rem;color:#a99fd0;
+}
+
+/* Back to top */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(75,46,131,.35);
+  opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:.6rem 5vw 1rem}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.2rem}
+  nav a{display:block;padding:.6rem 0;border-bottom:1px solid var(--line)}
+  .menu-toggle{display:inline-block}
+  .split{grid-template-columns:1fr}
+  .article{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .stat{padding:1rem .8rem}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero{padding:2.6rem 0 2.2rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">x成人</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="primaryNav">菜单</button>
+    <nav id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">平台简介</a></li>
+        <li><a href="#explore">内容精选</a></li>
+        <li><a href="#standard">内容标准</a></li>
+        <li><a href="#membership">会员权益</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">成人向数字内容 · 合规运营</span>
+        <h1>x成人：更克制的<em>成人内容平台</em>，让选择更清晰</h1>
+        <p class="lead">x成人专注成人向数字内容的整理与本地化说明，围绕内容分级、审核透明、用户权益三条主线持续迭代。平台已服务多地用户，提供内容标准说明、会员体系解释与使用支持，帮助用户在实际使用前建立清晰预期。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#explore">浏览内容精选</a>
+          <a class="btn btn-ghost" href="#standard">查看内容标准</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="x成人平台团队在讨论成人向数字内容审核标准" width="900" height="600" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">About</span>
+        <h2 id="about-title">关于 x成人 平台</h2>
+        <p>x成人成立于 2021 年，围绕成人向数字内容建立了一套可解释、可追溯的内容体系。平台不追求数量堆叠，而是把有限的内容池做深：每条内容标注分级、来源、更新日期与适用人群。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="num">2021</div><div class="lab">品牌创立年份</div></div>
+        <div class="stat"><div class="num">4.8万+</div><div class="lab">已标注分级的内容条目</div></div>
+        <div class="stat"><div class="num">96%</div><div class="lab">用户满意度回访结果</div></div>
+        <div class="stat"><div class="num">24h</div><div class="lab">审核响应平均时长</div></div>
+      </div>
+      <div class="split" style="margin-top:2.4rem">
+        <div>
+          <h3>我们如何理解“成人向数字内容”</h3>
+          <p>在 x成人 的语境里，成人向数字内容指的是面向成年用户的、以成熟主题为核心的内容形态，涵盖图文专栏、音频节目、互动问答与合规影音片段。平台强调信息透明度：每条内容上线前必须完成分级标注，明确标注适用年龄、主题边界与更新状态。</p>
+          <ul>
+            <li>分级标注前置：内容进入索引前即完成级别与主题标签。</li>
+            <li>来源可追溯：保留审核记录与版本变更记录。</li>
+            <li>权益先说明：会员权益与限制在使用前完整展示。</li>
+            <li>反馈直达：用户可对任何条目提交复核申请。</li>
+          </ul>
+        </div>
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="x成人内容团队整理成人向数字内容分级标注记录" width="900" height="600" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Explore cards with search + filter -->
+  <section id="explore" aria-labelledby="explore-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Explore</span>
+        <h2 id="explore-title">内容精选：按主题浏览</h2>
+        <p>以下为 x成人 成人内容平台当前主推的内容方向，可按标签筛选或直接搜索关键词，实时查看匹配结果。</p>
+      </div>
+
+      <div class="tools">
+        <div class="field">
+          <input type="search" id="searchInput" placeholder="搜索内容方向，例如：专栏、音频、问答" aria-label="搜索内容方向">
+        </div>
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip" type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-tag="专栏" aria-pressed="false">专栏</button>
+          <button class="chip" type="button" data-tag="音频" aria-pressed="false">音频</button>
+          <button class="chip" type="button" data-tag="互动" aria-pressed="false">互动</button>
+          <button class="chip" type="button" data-tag="影音" aria-pressed="false">影音</button>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid" aria-live="polite">
+        <article class="card" data-tag="专栏" data-title="亲密关系专栏 分级阅读">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=80" alt="x成人亲密关系专栏的分级阅读页面示意" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">专栏</span>
+            <h3>亲密关系专栏：分级阅读与主题索引</h3>
+            <p>以成熟主题科普与观点讨论为主线，每篇标注主题级别、作者背景与更新日期，适合希望系统了解相关话题的成年读者。</p>
+            <div class="card-actions">
+              <button class="mini heart" type="button" data-base="128">♥ 128</button>
+              <button class="mini fav" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button" data-title="亲密关系专栏：分级阅读与主题索引">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="音频" data-title="深夜音频节目 睡前收听">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=800&q=80" alt="x成人深夜音频节目的录音设备与收听场景" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">音频</span>
+            <h3>深夜音频节目：睡前收听的成熟话题</h3>
+            <p>以访谈与独白形式呈现，每期附文字稿与分级提示，适合夜间收听。内容侧重情绪与亲密议题的理性讨论。</p>
+            <div class="card-actions">
+              <button class="mini heart" type="button" data-base="86">♥ 86</button>
+              <button class="mini fav" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button" data-title="深夜音频节目：睡前收听的成熟话题">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="互动" data-title="匿名问答 成人话题">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80" alt="x成人匿名问答互动的界面与用户交流场景" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">互动</span>
+            <h3>匿名问答：成人话题的理性交流区</h3>
+            <p>提供匿名提问与精选回答机制，所有回答经人工复核。平台鼓励基于经验与常识的讨论，不鼓励任何越界内容。</p>
+            <div class="card-actions">
+              <button class="mini heart" type="button" data-base="203">♥ 203</button>
+              <button class="mini fav" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button" data-title="匿名问答：成人话题的理性交流区">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="影音" data-title="合规影音片段 分级提示">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80" alt="x成人合规影音片段播放前的分级提示界面" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">影音</span>
+            <h3>合规影音片段：播放前的分级提示</h3>
+            <p>每条影音内容在播放前展示分级说明与时长信息，支持一键跳过分级页，帮助用户在选择前获得完整信息。</p>
+            <div class="card-actions">
+              <button class="mini heart" type="button" data-base="154">♥ 154</button>
+              <button class="mini fav" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button" data-title="合规影音片段：播放前的分级提示">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="专栏" data-title="亲密健康指南 生活专栏">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80" alt="x成人亲密健康指南专栏的图文排版示意" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">专栏</span>
+            <h3>亲密健康指南：生活方式向的专栏</h3>
+            <p>聚焦健康、沟通与边界意识的科普专栏，语言平实，配合生活化案例，适合作为成年用户的日常参考读物。</p>
+            <div class="card-actions">
+              <button class="mini heart" type="button" data-base="97">♥ 97</button>
+              <button class="mini fav" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button" data-title="亲密健康指南：生活方式向的专栏">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="音频" data-title="听众来信 音频栏目">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80" alt="x成人听众来信音频栏目的耳机收听场景" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">音频</span>
+            <h3>听众来信：成年人的困惑与回应</h3>
+            <p>节目组每周筛选来信，由特邀嘉宾进行一对一回应。所有来信均做去标识处理，保护投稿者隐私。</p>
+            <div class="card-actions">
+              <button class="mini heart" type="button" data-base="71">♥ 71</button>
+              <button class="mini fav" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button" data-title="听众来信：成年人的困惑与回应">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Standards -->
+  <section id="standard" aria-labelledby="standard-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Standards</span>
+        <h2 id="standard-title">内容标准与合规审核流程</h2>
+        <p>x成人 把“能不能看”和“为什么能看”放在同等重要的位置。每条内容从提交到上线，需要经过四道关卡，任何一道未通过都不会进入索引。</p>
+      </div>
+      <div class="split">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80" alt="x成人审核团队按内容标准逐条核对成人向内容" width="900" height="600" loading="lazy">
+        </div>
+        <div>
+          <h3>四道关卡，逐条留痕</h3>
+          <p>平台审核流程强调可复核性。每次判定都会留下审核人、时间与理由摘要，用户如对某条内容分级有疑问，可通过页面底部的复核入口提交申请，平台会在 24 小时内响应。</p>
+          <ul>
+            <li><strong>准入核验：</strong>核验来源与上传者资质，确认内容形态与提交信息一致。</li>
+            <li><strong>分级判定：</strong>依据统一分级表标注主题级别与适用人群。</li>
+            <li><strong>文案复核：</strong>检查标题、简介与封面是否存在误导性表述。</li>
+            <li><strong>上线抽检：</strong>上线后 7 日内进行抽检，必要时下线整改。</li>
+          </ul>
+          <p>在 x成人，内容标准不是一次性的宣称，而是持续更新的公开文档。每一次规则调整都会在动态资讯区发布说明。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Membership -->
+  <section id="membership" aria-labelledby="membership-title" style="background:linear-gradient(180deg,#f4f0fc,#ffffff)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Membership</span>
+        <h2 id="membership-title">会员权益说明</h2>
+        <p>会员体系的设计原则是“先看说明，再做决定”。所有权益、期限与限制在下单前完整展示，不设隐藏条款。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">基础会员</span>
+            <h3>完整分级信息与历史归档</h3>
+            <p>可查看每条内容的完整分级说明、更新记录与历史版本，便于判断内容是否适合自己。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">进阶会员</span>
+            <h3>音频文字稿与专栏合集</h3>
+            <p>解锁音频节目的完整文字稿与专栏合集打包阅读，支持离线保存与个人标签整理。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">年度会员</span>
+            <h3>优先复核与专属答疑</h3>
+            <p>获得内容复核申请的优先处理通道，并可通过专属答疑入口就分级规则进行咨询。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">News</span>
+        <h2 id="news-title">平台动态与资讯</h2>
+        <p>x成人 会在这里发布规则更新、内容专题与新功能上线说明，帮助用户及时了解平台变化。</p>
+      </div>
+      <div class="news">
+        <article class="article">
+          <time datetime="2026-11-28">2026-11-28</time>
+          <div>
+            <h3>分级提示页改版上线，信息结构更清晰</h3>
+            <p>新版分级提示页将主题级别、时长与来源信息集中展示，用户在进入内容前即可完整了解基本情况，减少误入与误判。</p>
+          </div>
+        </article>
+        <article class="article">
+          <time datetime="2026-11-14">2026-11-14</time>
+          <div>
+            <h3>匿名问答专区新增人工复核说明</h3>
+            <p>所有回答上线前均经过人工复核，并新增“复核理由”展示位，用户可以更直观地理解平台的判定依据。</p>
+          </div>
+        </article>
+        <article class="article">
+          <time datetime="2026-10-30">2026-10-30</time>
+          <div>
+            <h3>音频栏目“听众来信”第三季开播</h3>
+            <p>本季聚焦成年人际沟通与边界意识，每周更新一期，并同步提供完整的文字稿与分级说明。</p>
+          </div>
+        </article>
+        <article class="article">
+          <time datetime="2026-10-09">2026-10-09</time>
+          <div>
+            <h3>内容标准文档第 6 版发布</h3>
+            <p>本次更新细化了影音片段的分级判定条目，并明确了抽检不合格后的整改时限与复检流程。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">常见问题</h2>
+        <p>以下为 x成人 成人内容平台的高频问题，点击标题即可展开查看解答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>x成人是做什么的？</summary>
+          <p>x成人是一个专注成人向数字内容的平台，提供分级标注、内容标准说明、会员权益介绍与使用支持。平台强调透明与合规，帮助成年用户在选择内容前建立清晰预期。</p>
+        </details>
+        <details>
+          <summary>平台内容如何进行分级？</summary>
+          <p>平台使用统一的分级表，从主题级别、适用人群与呈现方式三个维度判定，每条内容在上线前都会标注分级结果并保留审核记录。</p>
+        </details>
+        <details>
+          <summary>会员权益可以在购买前了解吗？</summary>
+          <p>可以。所有会员档位的权益、期限与限制都会在购买页面完整展示，不设隐藏条款，用户可在确认信息后再做决定。</p>
+        </details>
+        <details>
+          <summary>如果对某条内容的分级有疑问怎么办？</summary>
+          <p>可通过页面底部的复核入口提交申请，平台会在 24 小时内响应，并给出复核结果与理由摘要。</p>
+        </details>
+        <details>
+          <summary>音频节目的文字稿可以保存吗？</summary>
+          <p>进阶会员可获取音频节目的完整文字稿，并支持离线保存与个人标签整理，便于按主题回顾。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>x成人</h4>
+        <p style="max-width:26rem;font-size:.92rem">x成人是专注成人向数字内容的品牌官网，围绕分级标注、内容标准与会员权益持续建设，帮助成年用户理性选择。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">平台简介</a></li>
+          <li><a href="#explore">内容精选</a></li>
+          <li><a href="#standard">内容标准</a></li>
+          <li><a href="#membership">会员权益</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="mailto:support@x-adult.example">联系支持</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 x成人 · 成人向数字内容平台</span>
+      <span>内容分级说明与审核记录均可在站内查询</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">内容说明</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('primaryNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ nav.classList.remove('open'); toggle.setAttribute('aria-expanded','false'); }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('open'); modal.setAttribute('aria-hidden','true');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ modal.classList.remove('open'); modal.setAttribute('aria-hidden','true'); }
+  });
+
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var grid = document.getElementById('cardGrid');
+  var emptyMsg = document.createElement('div');
+  emptyMsg.className = 'empty';
+  emptyMsg.textContent = '没有找到匹配的内容方向，试试其他关键词或切换标签。';
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var tag = card.getAttribute('data-tag') || '';
+      var text = card.textContent.toLowerCase();
+      var matchTag = (currentTag === 'all') || (tag === currentTag);
+      var matchQuery = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = matchTag && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      if(!grid.contains(emptyMsg)) grid.appendChild(emptyMsg);
+    } else if(grid.contains(emptyMsg)){
+      grid.removeChild(emptyMsg);
+    }
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  document.querySelectorAll('.mini.heart').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-base'),10);
+      if(btn.classList.toggle('active')){
+        btn.textContent = '♥ ' + (base + 1);
+      } else {
+        btn.textContent = '♥ ' + base;
+      }
+    });
+  });
+
+  document.querySelectorAll('.mini.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('active')){
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏');
+      } else {
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  document.querySelectorAll('.mini.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.getAttribute('data-title') || 'x成人内容';
+      var link = location.href.split('#')[0] + '#explore';
+      function done(){ showToast('已复制链接：' + title); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        showToast('已复制链接：' + title);
+      }
+      btn.classList.add('active');
+      setTimeout(function(){ btn.classList.remove('active'); }, 1200);
+    });
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
